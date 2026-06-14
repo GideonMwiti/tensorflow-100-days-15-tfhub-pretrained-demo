@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+*.png
+!hub_demo_results.png
+# Ignore downloaded temp images/txt files if created locally
+*.jpg
+*.txt
+!fallback_image.jpg
